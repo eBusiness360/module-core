@@ -9,7 +9,7 @@
         {
             "module": "Maxcode_Core",
             "package": "maxcode/module-core",
-            "latest_version": "1.0.10",
+            "latest_version": "1.0.11",
             "type": "free",
             "name": "Core",
             "description": "Shared foundation of the Maxcode range: a single admin tab, this catalogue and the upgrade banner.",
@@ -55,6 +55,16 @@
             "description": "Sends customers to the carrier's own tracking page from the shipment e-mail and the tracking page, even when the tracking number was typed by hand.",
             "url": "https://packagist.org/packages/maxcode/module-tracking-links",
             "docs_url": "https://github.com/eBusiness360/module-tracking-links"
+        },
+        {
+            "module": "Maxcode_StoreSmtp",
+            "package": "maxcode/module-store-smtp",
+            "latest_version": "1.0.0",
+            "type": "free",
+            "name": "Store SMTP",
+            "description": "Sends every email with the SMTP settings of its own store view, also from the admin and by cron (Magento 2.4.8+).",
+            "url": "https://packagist.org/packages/maxcode/module-store-smtp",
+            "docs_url": "https://github.com/eBusiness360/module-store-smtp"
         },
         {
             "module": "Maxcode_ProductQuestion",

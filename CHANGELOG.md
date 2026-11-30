@@ -3,6 +3,13 @@
 Toutes les évolutions notables du module sont consignées ici.
 Format : [Keep a Changelog](https://keepachangelog.com/fr/1.0.0/), versionnage [SemVer](https://semver.org/lang/fr/).
 
+## [1.0.11] — 2026-12-01
+
+### Ajouté
+- Catalogue embarqué : nouveau module gratuit **Store SMTP** (`maxcode/module-store-smtp` 1.0.0), qui fait partir
+  chaque e-mail avec les réglages SMTP de sa propre vue de magasin. Description traduite en fr_FR. Core 1.0.11.
+  Aucun changement de code.
+
 ## [1.0.10] — 2026-11-20
 
 ### Modifié
