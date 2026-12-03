@@ -3,6 +3,14 @@
 Toutes les évolutions notables du module sont consignées ici.
 Format : [Keep a Changelog](https://keepachangelog.com/fr/1.0.0/), versionnage [SemVer](https://semver.org/lang/fr/).
 
+## [1.0.12] — 2026-12-03
+
+### Ajouté
+- Catalogue embarqué : six modules ajoutés — gratuits : **Accounting Lock** 1.0.2, **City Validation** 1.0.1, **Export Select All** 1.0.2 ; payants : **Cart Popup Breeze** 1.0.5, **Product Labels** 1.2.1, **Supplier Order** 1.7.1. Descriptions traduites en fr_FR.
+
+### Modifié
+- Catalogue embarqué : dernières versions annoncées mises à jour (Admin Theme 2.0.7, Admin Theme Pro 1.1.3, AI Assistant 1.4.9, FAQ 1.2.3, Search Relevance 2.1.6, Sitemap Exclude CMS 1.0.3, Store SMTP 1.0.2, Tracking Links 1.1.3, Translation Fixes 1.1.1, Core 1.0.12). Aucun changement de code.
+
 ## [1.0.11] — 2026-12-01
 
 ### Ajouté

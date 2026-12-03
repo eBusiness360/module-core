@@ -9,7 +9,7 @@
         {
             "module": "Maxcode_Core",
             "package": "maxcode/module-core",
-            "latest_version": "1.0.11",
+            "latest_version": "1.0.12",
             "type": "free",
             "name": "Core",
             "description": "Shared foundation of the Maxcode range: a single admin tab, this catalogue and the upgrade banner.",
@@ -19,7 +19,7 @@
         {
             "module": "Maxcode_AdminBranding",
             "package": "maxcode/module-admin-branding",
-            "latest_version": "2.0.5",
+            "latest_version": "2.0.7",
             "type": "free",
             "name": "Admin Theme",
             "description": "A polished look for the Magento admin: buttons, borders and separators, plus a configurable logo and favicon.",
@@ -29,7 +29,7 @@
         {
             "module": "Maxcode_SitemapExcludeCms",
             "package": "maxcode/module-sitemap-exclude-cms",
-            "latest_version": "1.0.2",
+            "latest_version": "1.0.3",
             "type": "free",
             "name": "Sitemap Exclude CMS",
             "description": "One switch on each CMS page to keep it out of the XML sitemap.",
@@ -39,7 +39,7 @@
         {
             "module": "Maxcode_TranslationFixes",
             "package": "maxcode/module-translation-fixes",
-            "latest_version": "1.0.3",
+            "latest_version": "1.1.1",
             "type": "free",
             "name": "Translation Fixes",
             "description": "Makes translatable the Magento strings that are not exposed to translation.",
@@ -49,7 +49,7 @@
         {
             "module": "Maxcode_TrackingLinks",
             "package": "maxcode/module-tracking-links",
-            "latest_version": "1.1.2",
+            "latest_version": "1.1.3",
             "type": "free",
             "name": "Tracking Links",
             "description": "Sends customers to the carrier's own tracking page from the shipment e-mail and the tracking page, even when the tracking number was typed by hand.",
@@ -59,7 +59,7 @@
         {
             "module": "Maxcode_StoreSmtp",
             "package": "maxcode/module-store-smtp",
-            "latest_version": "1.0.0",
+            "latest_version": "1.0.2",
             "type": "free",
             "name": "Store SMTP",
             "description": "Sends every email with the SMTP settings of its own store view, also from the admin and by cron (Magento 2.4.8+).",
@@ -79,7 +79,7 @@
         {
             "module": "Maxcode_Faq",
             "package": "maxcode/module-faq",
-            "latest_version": "1.2.1",
+            "latest_version": "1.2.3",
             "type": "free",
             "name": "FAQ",
             "description": "One independent FAQ for your store: groups and questions per store view, FAQ page, widget, product, category and CMS blocks, FAQPage markup.",
@@ -99,7 +99,7 @@
         {
             "module": "Maxcode_AdminBrandingPro",
             "package": "maxcode/module-admin-branding-pro",
-            "latest_version": "1.1.2",
+            "latest_version": "1.1.3",
             "type": "paid",
             "name": "Admin Theme Pro",
             "description": "Set the colours, shapes and typography of the Maxcode admin theme from the back office.",
@@ -117,7 +117,7 @@
         {
             "module": "Maxcode_SearchRelevance",
             "package": "maxcode/module-search-relevance",
-            "latest_version": "2.1.5",
+            "latest_version": "2.1.6",
             "type": "paid",
             "name": "Search Relevance",
             "description": "Search relevance and analytics: a search layer, search weights, unwanted terms kept out, and a dashboard of what shoppers search for and what finds nothing.",
@@ -126,10 +126,67 @@
         {
             "module": "Maxcode_AiAssistant",
             "package": "maxcode/module-ai-assistant",
-            "latest_version": "1.4.8",
+            "latest_version": "1.4.9",
             "type": "paid",
             "name": "AI Assistant",
             "description": "An AI shopping assistant that answers shoppers from your catalog, pages and FAQ, with the name and face you choose.",
+            "url": null
+        },
+        {
+            "module": "Maxcode_AccountingLock",
+            "package": "maxcode/module-accounting-lock",
+            "latest_version": "1.0.2",
+            "type": "free",
+            "name": "Accounting Lock",
+            "description": "Makes it impossible to cancel an issued invoice or credit memo: an invoice is corrected with a credit memo, as bookkeeping rules expect.",
+            "url": "https://packagist.org/packages/maxcode/module-accounting-lock",
+            "docs_url": "https://github.com/eBusiness360/module-accounting-lock"
+        },
+        {
+            "module": "Maxcode_CityValidation",
+            "package": "maxcode/module-city-validation",
+            "latest_version": "1.0.1",
+            "type": "free",
+            "name": "City Validation",
+            "description": "Relaxes the customer address city validation so that digits, slashes, parentheses, typographic apostrophes, periods and commas no longer block checkout.",
+            "url": "https://packagist.org/packages/maxcode/module-city-validation",
+            "docs_url": "https://github.com/eBusiness360/module-city-validation"
+        },
+        {
+            "module": "Maxcode_ExportSelectAll",
+            "package": "maxcode/module-export-select-all",
+            "latest_version": "1.0.2",
+            "type": "free",
+            "name": "Export Select All",
+            "description": "Exclude All, Include All and Invert Selection buttons on the attribute grid of the export screen.",
+            "url": "https://packagist.org/packages/maxcode/module-export-select-all",
+            "docs_url": "https://github.com/eBusiness360/module-export-select-all"
+        },
+        {
+            "module": "Maxcode_CartPopupBreeze",
+            "package": "maxcode/module-cart-popup-breeze",
+            "latest_version": "1.0.5",
+            "type": "paid",
+            "name": "Cart Popup Breeze",
+            "description": "Add-to-cart confirmation popup for stores running the Breeze theme: what was added, one-click add of related products and a cart summary.",
+            "url": null
+        },
+        {
+            "module": "Maxcode_ProductLabels",
+            "package": "maxcode/module-product-labels",
+            "latest_version": "1.2.1",
+            "type": "paid",
+            "name": "Product Labels",
+            "description": "Lightweight product labels: sale percentage, new, attribute-driven and stock badges on listing cards and product pages, rendered on the server.",
+            "url": null
+        },
+        {
+            "module": "Maxcode_SupplierOrder",
+            "package": "maxcode/module-supplier-order",
+            "latest_version": "1.7.1",
+            "type": "paid",
+            "name": "Supplier Order",
+            "description": "Supplier purchase orders: PDF purchase order, e-mail sending, full or partial reception with stock credit, and drop-shipping from a customer order.",
             "url": null
         }
     ]
