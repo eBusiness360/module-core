@@ -3,6 +3,11 @@
 Toutes les évolutions notables du module sont consignées ici.
 Format : [Keep a Changelog](https://keepachangelog.com/fr/1.0.0/), versionnage [SemVer](https://semver.org/lang/fr/).
 
+## [1.0.13] — 2026-12-04
+
+### Ajouté
+- Catalogue embarqué : trois modules payants ajoutés — **Bank Transfer Qonto** 0.5.0, **Easy Admin Order** 0.2.0 et **Ultimate Dashboard** 0.25.0. Descriptions traduites en fr_FR. Core 1.0.13. Aucun changement de code.
+
 ## [1.0.12] — 2026-12-03
 
 ### Ajouté

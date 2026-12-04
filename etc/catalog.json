@@ -9,7 +9,7 @@
         {
             "module": "Maxcode_Core",
             "package": "maxcode/module-core",
-            "latest_version": "1.0.12",
+            "latest_version": "1.0.13",
             "type": "free",
             "name": "Core",
             "description": "Shared foundation of the Maxcode range: a single admin tab, this catalogue and the upgrade banner.",
@@ -187,6 +187,33 @@
             "type": "paid",
             "name": "Supplier Order",
             "description": "Supplier purchase orders: PDF purchase order, e-mail sending, full or partial reception with stock credit, and drop-shipping from a customer order.",
+            "url": null
+        },
+        {
+            "module": "Maxcode_BankTransferQonto",
+            "package": "maxcode/module-bank-transfer-qonto",
+            "latest_version": "0.5.0",
+            "type": "paid",
+            "name": "Bank Transfer Qonto",
+            "description": "Bank transfer payment with deposit or full payment, EPC QR code and automatic reconciliation of incoming transfers through the Qonto API.",
+            "url": null
+        },
+        {
+            "module": "Maxcode_EasyAdminOrder",
+            "package": "maxcode/module-easy-admin-order",
+            "latest_version": "0.2.0",
+            "type": "paid",
+            "name": "Easy Admin Order",
+            "description": "Makes the admin New Order and New Quote screens easier: the store step proposes the customer's store and asks to confirm it.",
+            "url": null
+        },
+        {
+            "module": "Maxcode_UltimateDashboard",
+            "package": "maxcode/module-ultimate-dashboard",
+            "latest_version": "0.25.0",
+            "type": "paid",
+            "name": "Ultimate Dashboard",
+            "description": "An admin dashboard for sales, products, stock, customers, abandoned carts, searches, acquisition, SEO, Ads and e-mailing, with period comparison.",
             "url": null
         }
     ]
