@@ -3,6 +3,11 @@
 Toutes les évolutions notables du module sont consignées ici.
 Format : [Keep a Changelog](https://keepachangelog.com/fr/1.0.0/), versionnage [SemVer](https://semver.org/lang/fr/).
 
+## [1.0.15] - 2026-12-10 — Texte de présentation
+
+### Modifié
+- Texte « À propos de Core » : « L'onglet Maxcode by eBusiness360.fr réunit les réglages de tous les modules Maxcode » (anglais et français).
+
 ## [1.0.14] - 2026-12-09 — Onglet Maxcode by eBusiness360.fr
 
 ### Modifié
