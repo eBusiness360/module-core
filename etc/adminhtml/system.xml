@@ -7,7 +7,7 @@
             s'y rattachent avec <tab>maxcode</tab>.
         -->
         <tab id="maxcode" translate="label" sortOrder="400" class="maxcode-tab">
-            <label>Maxcode</label>
+            <label>Maxcode by eBusiness360.fr</label>
         </tab>
         <section id="maxcode_core" translate="label" sortOrder="10"
                  showInDefault="1" showInWebsite="0" showInStore="0">

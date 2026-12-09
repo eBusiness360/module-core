@@ -296,6 +296,20 @@
     --maxcode-core-blue-soft: #eef3fc;
 }
 
+/* Mini logo eBusiness360 devant le titre de l'onglet (même principe que MagePal) */
+.maxcode-tab > .admin__page-nav-title strong {
+    align-items: center;
+    display: flex;
+}
+
+.maxcode-tab > .admin__page-nav-title strong::before {
+    background: url('../images/ebusiness360-mark.svg') no-repeat center / contain;
+    content: '';
+    flex: 0 0 2.8rem;
+    height: 2.8rem;
+    margin-right: 1rem;
+}
+
 /* Compteur sur l'onglet Maxcode du menu de gauche (même principe que le compteur Swissup) */
 .maxcode-tab > .admin__page-nav-title._collapsible {
     padding-right: 8rem;
