@@ -3,6 +3,11 @@
 Toutes les évolutions notables du module sont consignées ici.
 Format : [Keep a Changelog](https://keepachangelog.com/fr/1.0.0/), versionnage [SemVer](https://semver.org/lang/fr/).
 
+## [1.0.14] - 2026-12-09 — Onglet Maxcode by eBusiness360.fr
+
+### Modifié
+- Onglet de configuration renommé « Maxcode by eBusiness360.fr », précédé du mini logo eBusiness360.
+
 ## [1.0.13] — 2026-12-04
 
 ### Ajouté

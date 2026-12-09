@@ -9,7 +9,7 @@
         {
             "module": "Maxcode_Core",
             "package": "maxcode/module-core",
-            "latest_version": "1.0.13",
+            "latest_version": "1.0.14",
             "type": "free",
             "name": "Core",
             "description": "Shared foundation of the Maxcode range: a single admin tab, this catalogue and the upgrade banner.",
@@ -19,7 +19,7 @@
         {
             "module": "Maxcode_AdminBranding",
             "package": "maxcode/module-admin-branding",
-            "latest_version": "2.0.7",
+            "latest_version": "2.0.13",
             "type": "free",
             "name": "Admin Theme",
             "description": "A polished look for the Magento admin: buttons, borders and separators, plus a configurable logo and favicon.",
@@ -79,7 +79,7 @@
         {
             "module": "Maxcode_Faq",
             "package": "maxcode/module-faq",
-            "latest_version": "1.2.3",
+            "latest_version": "1.2.4",
             "type": "free",
             "name": "FAQ",
             "description": "One independent FAQ for your store: groups and questions per store view, FAQ page, widget, product, category and CMS blocks, FAQPage markup.",
@@ -89,7 +89,7 @@
         {
             "module": "Maxcode_Popup",
             "package": "maxcode/module-popup",
-            "latest_version": "1.0.3",
+            "latest_version": "1.1.1",
             "type": "free",
             "name": "Popup",
             "description": "An editable welcome popup shown once to each new visitor, with its content in a CMS block per store view.",
@@ -117,7 +117,7 @@
         {
             "module": "Maxcode_SearchRelevance",
             "package": "maxcode/module-search-relevance",
-            "latest_version": "2.1.6",
+            "latest_version": "2.1.7",
             "type": "paid",
             "name": "Search Relevance",
             "description": "Search relevance and analytics: a search layer, search weights, unwanted terms kept out, and a dashboard of what shoppers search for and what finds nothing.",
@@ -126,7 +126,7 @@
         {
             "module": "Maxcode_AiAssistant",
             "package": "maxcode/module-ai-assistant",
-            "latest_version": "1.4.9",
+            "latest_version": "1.4.11",
             "type": "paid",
             "name": "AI Assistant",
             "description": "An AI shopping assistant that answers shoppers from your catalog, pages and FAQ, with the name and face you choose.",
@@ -135,7 +135,7 @@
         {
             "module": "Maxcode_AccountingLock",
             "package": "maxcode/module-accounting-lock",
-            "latest_version": "1.0.2",
+            "latest_version": "1.0.3",
             "type": "free",
             "name": "Accounting Lock",
             "description": "Makes it impossible to cancel an issued invoice or credit memo: an invoice is corrected with a credit memo, as bookkeeping rules expect.",
@@ -165,7 +165,7 @@
         {
             "module": "Maxcode_CartPopupBreeze",
             "package": "maxcode/module-cart-popup-breeze",
-            "latest_version": "1.0.5",
+            "latest_version": "1.1.1",
             "type": "paid",
             "name": "Cart Popup Breeze",
             "description": "Add-to-cart confirmation popup for stores running the Breeze theme: what was added, one-click add of related products and a cart summary.",
@@ -174,7 +174,7 @@
         {
             "module": "Maxcode_ProductLabels",
             "package": "maxcode/module-product-labels",
-            "latest_version": "1.2.1",
+            "latest_version": "1.3.0",
             "type": "paid",
             "name": "Product Labels",
             "description": "Lightweight product labels: sale percentage, new, attribute-driven and stock badges on listing cards and product pages, rendered on the server.",
@@ -183,7 +183,7 @@
         {
             "module": "Maxcode_SupplierOrder",
             "package": "maxcode/module-supplier-order",
-            "latest_version": "1.7.1",
+            "latest_version": "1.9.0",
             "type": "paid",
             "name": "Supplier Order",
             "description": "Supplier purchase orders: PDF purchase order, e-mail sending, full or partial reception with stock credit, and drop-shipping from a customer order.",
@@ -192,7 +192,7 @@
         {
             "module": "Maxcode_BankTransferQonto",
             "package": "maxcode/module-bank-transfer-qonto",
-            "latest_version": "0.5.0",
+            "latest_version": "0.6.2",
             "type": "paid",
             "name": "Bank Transfer Qonto",
             "description": "Bank transfer payment with deposit or full payment, EPC QR code and automatic reconciliation of incoming transfers through the Qonto API.",
@@ -201,7 +201,7 @@
         {
             "module": "Maxcode_EasyAdminOrder",
             "package": "maxcode/module-easy-admin-order",
-            "latest_version": "0.2.0",
+            "latest_version": "0.7.0",
             "type": "paid",
             "name": "Easy Admin Order",
             "description": "Makes the admin New Order and New Quote screens easier: the store step proposes the customer's store and asks to confirm it.",
@@ -210,7 +210,7 @@
         {
             "module": "Maxcode_UltimateDashboard",
             "package": "maxcode/module-ultimate-dashboard",
-            "latest_version": "0.25.0",
+            "latest_version": "0.26.1",
             "type": "paid",
             "name": "Ultimate Dashboard",
             "description": "An admin dashboard for sales, products, stock, customers, abandoned carts, searches, acquisition, SEO, Ads and e-mailing, with period comparison.",
