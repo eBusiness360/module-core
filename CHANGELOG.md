@@ -3,6 +3,14 @@
 Toutes les évolutions notables du module sont consignées ici.
 Format : [Keep a Changelog](https://keepachangelog.com/fr/1.0.0/), versionnage [SemVer](https://semver.org/lang/fr/).
 
+## [1.0.16] — 2026-12-10
+
+### Ajouté
+- Catalogue embarqué : onze modules payants ajoutés — **Accounting Export** 1.0.0, **Address Format** 1.2.0, **b.connect Sign-in** 0.2.0, **Commercial Discount** 1.0.1, **Customer Attributes** 0.1.1, **Delivery Date** 0.1.3, **Deposit** 0.2.0, **E-invoice Transmission** 0.2.0, **Instagram Feed** 1.1.1, **Order Success** 0.2.0 et **Quote** 0.4.7. Descriptions traduites en fr_FR.
+
+### Modifié
+- Catalogue embarqué : dernières versions annoncées mises à jour (Admin Theme 2.0.14, Admin Theme Pro 1.2.0, Bank Transfer Qonto 0.7.0, Tracking Links 1.1.4, Translation Fixes 1.2.0, Ultimate Dashboard 0.28.0, Core 1.0.16). Aucun changement de code.
+
 ## [1.0.15] - 2026-12-10 — Texte de présentation
 
 ### Modifié

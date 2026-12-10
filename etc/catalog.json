@@ -9,7 +9,7 @@
         {
             "module": "Maxcode_Core",
             "package": "maxcode/module-core",
-            "latest_version": "1.0.15",
+            "latest_version": "1.0.16",
             "type": "free",
             "name": "Core",
             "description": "Shared foundation of the Maxcode range: a single admin tab, this catalogue and the upgrade banner.",
@@ -19,7 +19,7 @@
         {
             "module": "Maxcode_AdminBranding",
             "package": "maxcode/module-admin-branding",
-            "latest_version": "2.0.13",
+            "latest_version": "2.0.14",
             "type": "free",
             "name": "Admin Theme",
             "description": "A polished look for the Magento admin: buttons, borders and separators, plus a configurable logo and favicon.",
@@ -39,7 +39,7 @@
         {
             "module": "Maxcode_TranslationFixes",
             "package": "maxcode/module-translation-fixes",
-            "latest_version": "1.1.1",
+            "latest_version": "1.2.0",
             "type": "free",
             "name": "Translation Fixes",
             "description": "Makes translatable the Magento strings that are not exposed to translation.",
@@ -49,7 +49,7 @@
         {
             "module": "Maxcode_TrackingLinks",
             "package": "maxcode/module-tracking-links",
-            "latest_version": "1.1.3",
+            "latest_version": "1.1.4",
             "type": "free",
             "name": "Tracking Links",
             "description": "Sends customers to the carrier's own tracking page from the shipment e-mail and the tracking page, even when the tracking number was typed by hand.",
@@ -99,7 +99,7 @@
         {
             "module": "Maxcode_AdminBrandingPro",
             "package": "maxcode/module-admin-branding-pro",
-            "latest_version": "1.1.3",
+            "latest_version": "1.2.0",
             "type": "paid",
             "name": "Admin Theme Pro",
             "description": "Set the colours, shapes and typography of the Maxcode admin theme from the back office.",
@@ -192,7 +192,7 @@
         {
             "module": "Maxcode_BankTransferQonto",
             "package": "maxcode/module-bank-transfer-qonto",
-            "latest_version": "0.6.2",
+            "latest_version": "0.7.0",
             "type": "paid",
             "name": "Bank Transfer Qonto",
             "description": "Bank transfer payment with deposit or full payment, EPC QR code and automatic reconciliation of incoming transfers through the Qonto API.",
@@ -210,10 +210,109 @@
         {
             "module": "Maxcode_UltimateDashboard",
             "package": "maxcode/module-ultimate-dashboard",
-            "latest_version": "0.26.1",
+            "latest_version": "0.28.0",
             "type": "paid",
             "name": "Ultimate Dashboard",
             "description": "An admin dashboard for sales, products, stock, customers, abandoned carts, searches, acquisition, SEO, Ads and e-mailing, with period comparison.",
+            "url": null
+        },
+        {
+            "module": "Maxcode_AccountingExport",
+            "package": "maxcode/module-accounting-export",
+            "latest_version": "1.0.0",
+            "type": "paid",
+            "name": "Accounting Export",
+            "description": "Exports invoices and credit memos to a sales journal CSV for your accountant.",
+            "url": null
+        },
+        {
+            "module": "Maxcode_AddressFormat",
+            "package": "maxcode/module-address-format",
+            "latest_version": "1.2.0",
+            "type": "paid",
+            "name": "Address Format",
+            "description": "Orders the address fields in the admin, the checkout and the address book, and shows read-only addresses in the local convention (postcode before city).",
+            "url": null
+        },
+        {
+            "module": "Maxcode_Bconnect",
+            "package": "maxcode/module-bconnect",
+            "latest_version": "0.2.0",
+            "type": "paid",
+            "name": "b.connect Sign-in",
+            "description": "b.connect sign-in (OpenID Connect with PKCE) for customers, without any third-party social login module.",
+            "url": null
+        },
+        {
+            "module": "Maxcode_CommercialDiscount",
+            "package": "maxcode/module-commercial-discount",
+            "latest_version": "1.0.1",
+            "type": "paid",
+            "name": "Commercial Discount",
+            "description": "A commercial discount for admin orders and quotes, with no coupon code, shown as a native discount on invoices, credit memos, PDF and e-mails.",
+            "url": null
+        },
+        {
+            "module": "Maxcode_CustomerAttributes",
+            "package": "maxcode/module-customer-attributes",
+            "latest_version": "0.1.1",
+            "type": "paid",
+            "name": "Customer Attributes",
+            "description": "Customer attributes on registration, My Account and the admin, per store view and customer group, with conditional display and a copy frozen on the order.",
+            "url": null
+        },
+        {
+            "module": "Maxcode_DeliveryDate",
+            "package": "maxcode/module-delivery-date",
+            "latest_version": "0.1.3",
+            "type": "paid",
+            "name": "Delivery Date",
+            "description": "A requested delivery date picked in the checkout, with a lead time in business days and closed dates, saved on the order.",
+            "url": null
+        },
+        {
+            "module": "Maxcode_Deposit",
+            "package": "maxcode/module-deposit",
+            "latest_version": "0.2.0",
+            "type": "paid",
+            "name": "Deposit",
+            "description": "Deposit invoices: create a deposit order from a parent order, pay it by any method and deduct it from the final invoice with native documents.",
+            "url": null
+        },
+        {
+            "module": "Maxcode_EinvoiceTransmission",
+            "package": "maxcode/module-einvoice-transmission",
+            "latest_version": "0.2.0",
+            "type": "paid",
+            "name": "E-invoice Transmission",
+            "description": "Nightly transmission of invoices and credit memos to the Super PDP e-invoicing platform, store by store.",
+            "url": null
+        },
+        {
+            "module": "Maxcode_InstagramFeed",
+            "package": "maxcode/module-instagram-feed",
+            "latest_version": "1.1.1",
+            "type": "paid",
+            "name": "Instagram Feed",
+            "description": "An Instagram feed widget fetched on the server and cached, with an encrypted token that never reaches the browser.",
+            "url": null
+        },
+        {
+            "module": "Maxcode_OrderSuccess",
+            "package": "maxcode/module-order-success",
+            "latest_version": "0.2.0",
+            "type": "paid",
+            "name": "Order Success",
+            "description": "Replaces the checkout success page with a complete order summary, a what-happens-next timeline and after-order help cards.",
+            "url": null
+        },
+        {
+            "module": "Maxcode_Quote",
+            "package": "maxcode/module-quote",
+            "latest_version": "0.4.7",
+            "type": "paid",
+            "name": "Quote",
+            "description": "Quotes built on the native admin order screen: versions, validity date with reminder and expiry, PDF by e-mail and a quote cart on the storefront.",
             "url": null
         }
     ]
