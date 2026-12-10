@@ -72,6 +72,7 @@ class ReaderTest extends TestCase
         $this->assertTrue($entries[1]->isComingSoon());
         $this->assertNull($entries[1]->url);
         $this->assertSame($entries[1], $reader->getByModule('Vendor_Paid'));
+        $this->assertSame($entries[1], $reader->getByModule('vendor_PAID'));
         $this->assertNull($reader->getByModule('Vendor_Unknown'));
     }
 

@@ -43,8 +43,8 @@ class StatusProvider
      */
     public function getStatus(Entry $entry): Status
     {
-        $path = $this->registrar->getPath(ComponentRegistrar::MODULE, $entry->module);
-        if ($path === null) {
+        $name = $this->registeredName($entry->module);
+        if ($name === null) {
             return new Status(
                 $entry->isComingSoon() ? Status::COMING_SOON : Status::NOT_INSTALLED,
                 null,
@@ -53,8 +53,11 @@ class StatusProvider
         }
 
         return new Status(
-            $this->moduleList->has($entry->module) ? Status::INSTALLED : Status::DISABLED,
-            $this->versionResolver->resolve($entry->package, $path),
+            $this->moduleList->has($name) ? Status::INSTALLED : Status::DISABLED,
+            $this->versionResolver->resolve(
+                $entry->package,
+                (string) $this->registrar->getPath(ComponentRegistrar::MODULE, $name)
+            ),
             $this->latestVersions->forEntry($entry)
         );
     }
@@ -67,6 +70,27 @@ class StatusProvider
      */
     public function isPresent(string $module): bool
     {
-        return $this->registrar->getPath(ComponentRegistrar::MODULE, $module) !== null;
+        return $this->registeredName($module) !== null;
+    }
+
+    /**
+     * Nom sous lequel le module est enregistré, sans tenir compte de la casse (« Maxcode_Bconnect » trouve
+     * « Maxcode_BConnect ») ; null s'il est absent.
+     *
+     * @param string $module Nom Magento du module.
+     * @return string|null
+     */
+    private function registeredName(string $module): ?string
+    {
+        if ($this->registrar->getPath(ComponentRegistrar::MODULE, $module) !== null) {
+            return $module;
+        }
+        foreach (array_keys((array) $this->registrar->getPaths(ComponentRegistrar::MODULE)) as $name) {
+            if (strcasecmp((string) $name, $module) === 0) {
+                return (string) $name;
+            }
+        }
+
+        return null;
     }
 }

@@ -69,7 +69,7 @@ class Reader
     public function getByModule(string $module): ?Entry
     {
         foreach ($this->getEntries() as $entry) {
-            if ($entry->module === $module) {
+            if (strcasecmp($entry->module, $module) === 0) {
                 return $entry;
             }
         }
@@ -127,10 +127,11 @@ class Reader
         $seen = [];
         foreach ((array) ($data['modules'] ?? []) as $row) {
             $entry = is_array($row) ? $this->buildEntry($row) : null;
-            if ($entry === null || isset($seen[$entry->module])) {
+            $key = $entry === null ? '' : strtolower($entry->module);
+            if ($entry === null || isset($seen[$key])) {
                 continue;
             }
-            $seen[$entry->module] = true;
+            $seen[$key] = true;
             $this->entries[] = $entry;
         }
     }

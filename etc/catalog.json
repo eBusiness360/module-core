@@ -9,7 +9,7 @@
         {
             "module": "Maxcode_Core",
             "package": "maxcode/module-core",
-            "latest_version": "1.0.16",
+            "latest_version": "1.0.17",
             "type": "free",
             "name": "Core",
             "description": "Shared foundation of the Maxcode range: a single admin tab, this catalogue and the upgrade banner.",
@@ -235,7 +235,7 @@
             "url": null
         },
         {
-            "module": "Maxcode_Bconnect",
+            "module": "Maxcode_BConnect",
             "package": "maxcode/module-bconnect",
             "latest_version": "0.2.0",
             "type": "paid",
@@ -280,7 +280,7 @@
             "url": null
         },
         {
-            "module": "Maxcode_EinvoiceTransmission",
+            "module": "Maxcode_EInvoiceTransmission",
             "package": "maxcode/module-einvoice-transmission",
             "latest_version": "0.2.0",
             "type": "paid",

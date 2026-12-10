@@ -9,6 +9,7 @@ declare(strict_types=1);
 
 namespace Maxcode\Core\Test\Unit\Model\Module;
 
+use Magento\Framework\Component\ComponentRegistrar;
 use Magento\Framework\Component\ComponentRegistrarInterface;
 use Magento\Framework\Module\ModuleListInterface;
 use Maxcode\Core\Model\Catalog\Entry;
@@ -101,6 +102,24 @@ class StatusProviderTest extends TestCase
         $status = $this->provider(null, false)->getStatus($this->entry(Entry::AVAILABILITY_SOON));
 
         $this->assertSame(Status::COMING_SOON, $status->state);
+    }
+
+    public function testModuleRegisteredWithAnotherCaseIsFound(): void
+    {
+        $this->registrar->method('getPath')->willReturnMap([
+            [ComponentRegistrar::MODULE, 'Vendor_Mod', null],
+            [ComponentRegistrar::MODULE, 'Vendor_MOD', '/path'],
+        ]);
+        $this->registrar->method('getPaths')->willReturn(['Vendor_Other' => '/other', 'Vendor_MOD' => '/path']);
+        $this->moduleList->method('has')->willReturnCallback(fn (string $name): bool => $name === 'Vendor_MOD');
+        $this->versions->method('resolve')->with('vendor/module-mod', '/path')->willReturn('0.2.0');
+        $provider = new StatusProvider($this->registrar, $this->moduleList, $this->versions, $this->latestVersions);
+
+        $status = $provider->getStatus($this->entry());
+
+        $this->assertSame(Status::INSTALLED, $status->state);
+        $this->assertSame('0.2.0', $status->version);
+        $this->assertTrue($provider->isPresent('vendor_mod'));
     }
 
     public function testIsPresentIgnoresWhetherTheModuleIsEnabled(): void

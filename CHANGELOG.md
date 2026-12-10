@@ -3,6 +3,15 @@
 Toutes les évolutions notables du module sont consignées ici.
 Format : [Keep a Changelog](https://keepachangelog.com/fr/1.0.0/), versionnage [SemVer](https://semver.org/lang/fr/).
 
+## [1.0.17] — 2026-12-10
+
+### Corrigé
+- Liste des modules : **b.connect Sign-in** s'affichait « Non installé » alors que le module est installé et actif. Le catalogue déclarait `Maxcode_Bconnect` au lieu de `Maxcode_BConnect`. Même erreur corrigée pour **E-invoice Transmission** (`Maxcode_EInvoiceTransmission`).
+- La détection d'installation ne tient plus compte de la casse du nom de module (registre des composants et recherche dans le catalogue).
+
+### Ajouté
+- Test unitaire `CatalogConsistencyTest` : chaque nom de module et de paquet du catalogue est comparé à `etc/module.xml` et `composer.json` des paquets Maxcode présents à côté de Core (vendor/maxcode/ ou dépôts clonés).
+
 ## [1.0.16] — 2026-12-10
 
 ### Ajouté
