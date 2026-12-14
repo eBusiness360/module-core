@@ -9,7 +9,7 @@
         {
             "module": "Maxcode_Core",
             "package": "maxcode/module-core",
-            "latest_version": "1.0.17",
+            "latest_version": "1.0.18",
             "type": "free",
             "name": "Core",
             "description": "Shared foundation of the Maxcode range: a single admin tab, this catalogue and the upgrade banner.",
@@ -250,6 +250,15 @@
             "type": "paid",
             "name": "Commercial Discount",
             "description": "A commercial discount for admin orders and quotes, with no coupon code, shown as a native discount on invoices, credit memos, PDF and e-mails.",
+            "url": null
+        },
+        {
+            "module": "Maxcode_CustomerApproval",
+            "package": "maxcode/module-customer-approval",
+            "latest_version": "0.1.0",
+            "type": "paid",
+            "name": "Customer Approval",
+            "description": "Customer accounts stay locked until an administrator approves them, with automatic rules, a reason for each disapproval and e-mails to the customer and your team.",
             "url": null
         },
         {

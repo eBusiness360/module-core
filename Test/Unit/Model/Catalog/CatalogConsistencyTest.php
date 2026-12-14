@@ -49,6 +49,17 @@ class CatalogConsistencyTest extends TestCase
         }
     }
 
+    public function testCustomerApprovalIsListedAsPaidWithItsFrenchDescription(): void
+    {
+        $listed = array_column($this->entries(), null, 'module')['Maxcode_CustomerApproval'] ?? null;
+
+        $this->assertNotNull($listed, 'Maxcode_CustomerApproval manque au catalogue.');
+        $this->assertSame('maxcode/module-customer-approval', $listed['package']);
+        $this->assertSame('paid', $listed['type']);
+        $french = (string) file_get_contents($this->coreDir() . '/i18n/fr_FR.csv');
+        $this->assertStringContainsString('"' . $listed['description'] . '",', $french);
+    }
+
     public function testModuleAndPackageNamesMatchTheInstalledPackages(): void
     {
         $parent = dirname($this->coreDir());

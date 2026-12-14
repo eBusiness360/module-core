@@ -3,6 +3,11 @@
 Toutes les évolutions notables du module sont consignées ici.
 Format : [Keep a Changelog](https://keepachangelog.com/fr/1.0.0/), versionnage [SemVer](https://semver.org/lang/fr/).
 
+## [1.0.18] — 2026-12-14
+
+### Ajouté
+- Catalogue embarqué : module payant **Customer Approval** 0.1.0, avec sa description en fr_FR.
+
 ## [1.0.17] — 2026-12-10
 
 ### Corrigé
