@@ -8,6 +8,9 @@ Format : [Keep a Changelog](https://keepachangelog.com/fr/1.0.0/), versionnage [
 ### Ajouté
 - Catalogue embarqué : module payant **Customer Approval** 0.1.0, avec sa description en fr_FR.
 
+### Modifié
+- Catalogue embarqué : dernières versions annoncées mises à jour (Admin Theme 2.0.16, Translation Fixes 1.4.0, Store SMTP 1.1.0, Bank Transfer Qonto 0.7.1, Easy Admin Order 0.7.1, Address Format 1.2.1, Commercial Discount 1.1.0, Delivery Date 0.1.4, E-invoice Transmission 0.3.1, Instagram Feed 1.2.0, Order Success 0.3.0, Quote 0.5.2, Core 1.0.18). Aucun changement de code.
+
 ## [1.0.17] — 2026-12-10
 
 ### Corrigé
