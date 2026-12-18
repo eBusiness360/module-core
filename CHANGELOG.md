@@ -3,6 +3,14 @@
 Toutes les évolutions notables du module sont consignées ici.
 Format : [Keep a Changelog](https://keepachangelog.com/fr/1.0.0/), versionnage [SemVer](https://semver.org/lang/fr/).
 
+## [1.0.19] — 2026-12-18
+
+### Ajouté
+- Catalogue embarqué : nouveau module payant **Customer Grid** 1.0.4 (statistiques de commandes dans la grille Clients). Description traduite en fr_FR.
+
+### Modifié
+- Catalogue embarqué : dernières versions annoncées mises à jour (core 1.0.18->1.0.19, product-question 1.0.2->1.0.3, popup 1.1.1->1.1.2, product-labels 1.3.0->1.3.1, bank-transfer-qonto 0.7.1->0.7.3, easy-admin-order 0.7.1->0.8.0, accounting-export 1.0.0->1.0.1, commercial-discount 1.1.0->1.1.1, customer-approval 0.1.0->0.1.1, customer-attributes 0.1.1->0.1.2, delivery-date 0.1.4->0.1.5, instagram-feed 1.2.0->1.2.1, order-success 0.3.0->0.3.1, quote 0.5.2->0.5.3). Aucun changement de code.
+
 ## [1.0.18] — 2026-12-14
 
 ### Ajouté
