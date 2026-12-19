@@ -3,6 +3,11 @@
 Toutes les évolutions notables du module sont consignées ici.
 Format : [Keep a Changelog](https://keepachangelog.com/fr/1.0.0/), versionnage [SemVer](https://semver.org/lang/fr/).
 
+## [1.0.20] — 2026-12-19
+
+### Modifié
+- Catalogue embarqué : **FAQ** devient un module payant (1.4.0) ; liens vers Packagist et GitHub retirés, son dépôt est privé. Aucun changement de code.
+
 ## [1.0.19] — 2026-12-18
 
 ### Ajouté
